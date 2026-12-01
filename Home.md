@@ -6,5 +6,5 @@ KubeJS support for many tech and magic mods: register new content and write reci
 
 ---
 
-- 🇪🇸 **[Español](wiki.es)**
-- 🇪🇳 **[English](wiki.en)**
+- 🇪🇸 **[Español](Wiki-Spanish)**
+- 🇪🇳 **[English](Wiki-English)**
